@@ -73,8 +73,8 @@
   },
   {
     "id": 13,
-    "keyword": "Update mobile number",
-    "note": "Customer called to update their mobile number. After completing the required verification, the mobile number was updated accordingly.",
+    "keyword": "Update mobile/phone number",
+    "note": "Customer called to update their mobile/phone number. After completing the required verification, the mobile/phone number was updated accordingly.",
     "category": "incoming"
   },
   {
